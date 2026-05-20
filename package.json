@@ -1,0 +1,47 @@
+{
+  "name": "xhs-visual-sidecar",
+  "version": "0.1.0",
+  "description": "Local Windows MCP sidecar for observing Tencent App Store Xiaohongshu pages.",
+  "type": "module",
+  "private": false,
+  "main": "src/mcp-server.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wanqiumudong/xhs-visual-sidecar.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wanqiumudong/xhs-visual-sidecar/issues"
+  },
+  "homepage": "https://github.com/wanqiumudong/xhs-visual-sidecar#readme",
+  "bin": {
+    "xhs-visual-sidecar": "src/mcp-server.js",
+    "xhs-visual-sidecar-cli": "src/cli.js"
+  },
+  "scripts": {
+    "mcp": "node src/mcp-server.js",
+    "launch": "node src/cli.js launch",
+    "observe": "node src/cli.js observe",
+    "scroll": "node src/cli.js scroll",
+    "clear": "node src/cli.js clear",
+    "context": "node src/cli.js context",
+    "info": "node src/cli.js info",
+    "check": "node --check src/mcp-server.js && node --check src/window-tools.js && node --check src/cli.js",
+    "package:release": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/package-release.ps1"
+  },
+  "keywords": [
+    "mcp",
+    "codex",
+    "windows",
+    "xiaohongshu",
+    "rednote",
+    "rpa",
+    "vision"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

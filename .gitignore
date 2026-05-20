@@ -1,0 +1,11 @@
+node_modules/
+artifacts/
+.codex/config.toml
+.vscode/
+.local/
+.env
+.env.*
+*.log
+storageState.json
+cookies.json
+dist/
